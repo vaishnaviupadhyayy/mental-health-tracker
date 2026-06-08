@@ -15,7 +15,7 @@ from datetime import datetime, timedelta
 import plotly.graph_objects as go
 import pandas as pd
 
-DB_NAME = 'mentalhealth.db'
+DB_NAME = 'mentalhealth_v2.db'
 
 def create_table():
     conn = sqlite3.connect(DB_NAME)
