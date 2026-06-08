@@ -20,6 +20,7 @@ DB_NAME = 'mentalhealth.db'
 def create_table():
     conn = sqlite3.connect(DB_NAME)
     c = conn.cursor()
+    c.execute("DROP TABLE IF EXISTS mental_health_entries")
     c.execute("""
         CREATE TABLE IF NOT EXISTS mental_health_entries (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
